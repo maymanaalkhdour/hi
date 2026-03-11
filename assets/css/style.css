@@ -1,0 +1,41 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+ .portfolio{
+    /* background-color: aquamarine; */
+   width: 800px;
+    padding: 50px 0px;
+    margin: auto;
+ }
+ .content{
+    /* background-color: rgb(168, 144, 191); */
+    width:calc((100% - 20px)/ 3) ;
+    float: left;
+    /* border: 2px solid black; */
+    padding :3px 3px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+    
+ }
+ p{
+    text-align: center;
+    padding-top: 6px;
+
+ }
+ h3{
+    padding-top:7px;
+    text-align: center;
+}
+h2{
+     /* padding-top: 5px; */
+    text-align: center;
+ }
+ img{
+    width: 100%;
+ }
+ .clear{
+    clear: both;
+ }
+ 
